@@ -5,13 +5,13 @@
     <a href="/LICENSE.md">
       <img src="https://img.shields.io/badge/license-MIT-blue.svg">
     </a>
-     <a href="https://github.com/instriq/templates-microservice/releases">
+     <a href="https://github.com/lesis-lat/templates-microservice/releases">
       <img src="https://img.shields.io/badge/version-0.0.1-blue.svg">
     </a>
     <br/>
-    <img src="https://github.com/instriq/templates-microservice/actions/workflows/linter.yml/badge.svg">
-    <img src="https://github.com/instriq/templates-microservice/actions/workflows/zarn.yml/badge.svg">
-    <img src="https://github.com/instriq/templates-microservice/actions/workflows/security-gate.yml/badge.svg">
+    <img src="https://github.com/lesis-lat/templates-microservice/actions/workflows/linter.yml/badge.svg">
+    <img src="https://github.com/lesis-lat/templates-microservice/actions/workflows/zarn.yml/badge.svg">
+    <img src="https://github.com/lesis-lat/templates-microservice/actions/workflows/security-gate.yml/badge.svg">
   </p>
 </p>
 
@@ -28,7 +28,7 @@ Writing vulnerability reports is a time-consuming task. This microservice provid
 To run this microservice, you need to install the following dependencies:
 
 ```
-$ git clone https://github.com/instriq/templates-microservice
+$ git clone https://github.com/lesis-lat/templates-microservice
 $ cd templates-microservice
 $ cpanm --installdeps .
 $ perl app.pl daemon -m production -l http://\*:9090
